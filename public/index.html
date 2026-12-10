@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stadtbaron – Kaufen. Bauen. Abkassieren.</title>
+<meta name="description" content="Stadtbaron ist ein kostenloses Städte-Handelsspiel für zwei bis acht Leute. Raum erstellen, Link schicken, losspielen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<header class="top">
+  <button type="button" id="logo" class="logo" aria-label="Stadtbaron"><span class="mark"></span>Stadt<span class="lo2">baron</span></button>
+  <div class="tr">
+    <button type="button" class="coins" data-act="shop" aria-label="Münzen, Shop öffnen"><i class="coin"></i><b id="coins">0</b></button>
+    <button type="button" class="tbtn" data-act="shop">Shop</button>
+    <button type="button" id="acct" class="acct" data-act="acct" aria-label="Konto"></button>
+  </div>
+</header>
+
+<main id="menu" class="menu">
+  <div class="bgicons" aria-hidden="true"><i>✈</i><i>⚡</i><i>✦</i><i>?</i><i>%</i><i>☀</i><i>▣</i><i>⚑</i><i>✦</i><i>✈</i></div>
+  <div id="menuc" class="menuc"></div>
+  <p class="foot">Stadtbaron · kostenlos, ohne Werbung, ohne echtes Geld</p>
+</main>
+
+<main id="game" class="game" hidden>
+  <aside id="left" class="col"></aside>
+  <div class="board" id="board">
+    <div id="tiles" class="tiles"></div>
+    <div id="center" class="center"></div>
+  </div>
+  <aside id="right" class="col"></aside>
+</main>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" role="status" hidden></div>
+<script src="/engine.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
